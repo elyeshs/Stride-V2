@@ -1,0 +1,6 @@
+{
+  "name": "Planificateur d'Entraînement et Suivi de Santé",
+  "description": "Application complète pour planifier ses séances d'entraînement (musculation, cardio), calculer son métabolisme, suivre son poids, son cardio et son hydratation quotidienne avec rappels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
